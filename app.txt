@@ -1,0 +1,892 @@
+[2026-04-15T08:13:17.700Z] App starting...
+[2026-04-15T08:13:21.955Z] 全局快捷键 F8 注册成功
+[2026-04-15T08:13:31.328Z] 全局快捷键 F8 被按下
+[2026-04-15T08:13:36.702Z] 全局快捷键 F8 被按下
+[2026-04-15T08:13:42.021Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:42.021Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:42.021Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:42.021Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:42.021Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.113Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:45.202Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.201Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.202Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.202Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.202Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:45.222Z] 点击计数 +1, 下次间隔: 112ms
+[2026-04-15T08:13:45.339Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.339Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.339Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.356Z] 点击计数 +1, 下次间隔: 106ms
+[2026-04-15T08:13:45.339Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:45.339Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.463Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.463Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.463Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.464Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:45.463Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.480Z] 点击计数 +1, 下次间隔: 114ms
+[2026-04-15T08:13:45.602Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.602Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.602Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.602Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.602Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:45.619Z] 点击计数 +1, 下次间隔: 101ms
+[2026-04-15T08:13:45.628Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:45.727Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.727Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.727Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.727Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:45.727Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.745Z] 点击计数 +1, 下次间隔: 100ms
+[2026-04-15T08:13:45.752Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:45.851Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:45.851Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.851Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:45.851Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.851Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.870Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:45.877Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:45.989Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:45.989Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:45.989Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:45.989Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.006Z] 点击计数 +1, 下次间隔: 114ms
+[2026-04-15T08:13:45.989Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.012Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.131Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.131Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.131Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.131Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.131Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.150Z] 点击计数 +1, 下次间隔: 108ms
+[2026-04-15T08:13:46.152Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.262Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.262Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.262Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.262Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.262Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.262Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.281Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:46.387Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.396Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.396Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.396Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.396Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.396Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.408Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:46.506Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.506Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.506Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.506Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.506Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.516Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:46.523Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.614Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.614Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.614Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.614Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.614Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.624Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:46.667Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.738Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.739Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.739Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.739Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.739Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.749Z] 点击计数 +1, 下次间隔: 97ms
+[2026-04-15T08:13:46.792Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.849Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.848Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.849Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.849Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.849Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.859Z] 点击计数 +1, 下次间隔: 102ms
+[2026-04-15T08:13:46.916Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:46.972Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:46.972Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:46.972Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:46.972Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:46.972Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:46.982Z] 点击计数 +1, 下次间隔: 100ms
+[2026-04-15T08:13:47.025Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.081Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.082Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.082Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.082Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.082Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.091Z] 点击计数 +1, 下次间隔: 111ms
+[2026-04-15T08:13:47.134Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.205Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.205Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.205Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.205Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.205Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.220Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:47.257Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.314Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.314Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.314Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.314Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.314Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.326Z] 点击计数 +1, 下次间隔: 100ms
+[2026-04-15T08:13:47.380Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.437Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.437Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.437Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.437Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.437Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.446Z] 点击计数 +1, 下次间隔: 112ms
+[2026-04-15T08:13:47.490Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.564Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.564Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.564Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.565Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.564Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.574Z] 点击计数 +1, 下次间隔: 102ms
+[2026-04-15T08:13:47.600Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.690Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.689Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.690Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.690Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.700Z] 点击计数 +1, 下次间隔: 103ms
+[2026-04-15T08:13:47.690Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.726Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.814Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.814Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.814Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.814Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.814Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.824Z] 点击计数 +1, 下次间隔: 114ms
+[2026-04-15T08:13:47.833Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:47.939Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:47.939Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:47.939Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:47.939Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:47.939Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:47.950Z] 点击计数 +1, 下次间隔: 111ms
+[2026-04-15T08:13:47.956Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.064Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.064Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.064Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.064Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.074Z] 点击计数 +1, 下次间隔: 114ms
+[2026-04-15T08:13:48.064Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.082Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.200Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.201Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.201Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.200Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.211Z] 点击计数 +1, 下次间隔: 99ms
+[2026-04-15T08:13:48.200Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.220Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.324Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.324Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.324Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.324Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.324Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.337Z] 点击计数 +1, 下次间隔: 114ms
+[2026-04-15T08:13:48.343Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.464Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.464Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.464Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.464Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.464Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.475Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:48.476Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.589Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.589Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.589Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.589Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.589Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.599Z] 点击计数 +1, 下次间隔: 111ms
+[2026-04-15T08:13:48.600Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.714Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.714Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.714Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.714Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.724Z] 点击计数 +1, 下次间隔: 112ms
+[2026-04-15T08:13:48.714Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.730Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.839Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.839Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.839Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.839Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.839Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.851Z] 点击计数 +1, 下次间隔: 101ms
+[2026-04-15T08:13:48.857Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:48.962Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:48.962Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:48.962Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:48.962Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:48.963Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:48.972Z] 点击计数 +1, 下次间隔: 95ms
+[2026-04-15T08:13:48.983Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.071Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.072Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.071Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.071Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.072Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.082Z] 点击计数 +1, 下次间隔: 112ms
+[2026-04-15T08:13:49.110Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.196Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.196Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.196Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.196Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.196Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.206Z] 点击计数 +1, 下次间隔: 103ms
+[2026-04-15T08:13:49.235Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.320Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.320Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.320Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.320Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.331Z] 点击计数 +1, 下次间隔: 86ms
+[2026-04-15T08:13:49.320Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.372Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.427Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.427Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.427Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.427Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.427Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.437Z] 点击计数 +1, 下次间隔: 106ms
+[2026-04-15T08:13:49.494Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.550Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.550Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.550Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.550Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.550Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.560Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:49.603Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.659Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.659Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.659Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.659Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.659Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.671Z] 点击计数 +1, 下次间隔: 94ms
+[2026-04-15T08:13:49.725Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.766Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.766Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.766Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.776Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:49.766Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.766Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.848Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.874Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.874Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.874Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.874Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.874Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.884Z] 点击计数 +1, 下次间隔: 95ms
+[2026-04-15T08:13:49.955Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:49.981Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:49.981Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:49.981Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:49.981Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:49.981Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:49.991Z] 点击计数 +1, 下次间隔: 88ms
+[2026-04-15T08:13:50.080Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.080Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.080Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.080Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.080Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.080Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.091Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:13:50.187Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.213Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.214Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.213Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.214Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.214Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.224Z] 点击计数 +1, 下次间隔: 108ms
+[2026-04-15T08:13:50.298Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.338Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.338Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.338Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.338Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.339Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.352Z] 点击计数 +1, 下次间隔: 86ms
+[2026-04-15T08:13:50.391Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.447Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.447Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.447Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.447Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.447Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.457Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:13:50.499Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.571Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.571Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.571Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.571Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.571Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.581Z] 点击计数 +1, 下次间隔: 110ms
+[2026-04-15T08:13:50.608Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.696Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.696Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.696Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.696Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.696Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.706Z] 点击计数 +1, 下次间隔: 97ms
+[2026-04-15T08:13:50.734Z] ❌ 点击执行错误: Command failed: "C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe" sendmouse left click
+
+[2026-04-15T08:13:50.805Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.805Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.805Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.805Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.805Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:50.816Z] 点击计数 +1, 下次间隔: 99ms
+[2026-04-15T08:13:50.936Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:50.936Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:50.936Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:50.936Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:50.948Z] 点击计数 +1, 下次间隔: 97ms
+[2026-04-15T08:13:50.936Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.052Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.053Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.053Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.053Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.065Z] 点击计数 +1, 下次间隔: 93ms
+[2026-04-15T08:13:51.053Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.163Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.163Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.163Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.163Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.163Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.175Z] 点击计数 +1, 下次间隔: 94ms
+[2026-04-15T08:13:51.284Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.284Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.284Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.284Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.284Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.294Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:51.382Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.382Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.382Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.382Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.382Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.394Z] 点击计数 +1, 下次间隔: 108ms
+[2026-04-15T08:13:51.504Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.504Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.504Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.504Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.504Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.514Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:13:51.628Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.627Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.628Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.628Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.628Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.638Z] 点击计数 +1, 下次间隔: 108ms
+[2026-04-15T08:13:51.751Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.751Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.751Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.751Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.751Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.764Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:51.860Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.860Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.860Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.860Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.860Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:51.870Z] 点击计数 +1, 下次间隔: 101ms
+[2026-04-15T08:13:51.982Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:51.982Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:51.982Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:51.982Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:51.992Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:51.982Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.121Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.121Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.121Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.121Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.121Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.131Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:52.226Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.226Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.226Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.226Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.226Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.239Z] 点击计数 +1, 下次间隔: 92ms
+[2026-04-15T08:13:52.335Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.335Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.335Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.335Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.335Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.347Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:52.460Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.460Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.460Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.460Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.460Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.472Z] 点击计数 +1, 下次间隔: 92ms
+[2026-04-15T08:13:52.571Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.572Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.572Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.572Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.572Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.582Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:52.681Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.681Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.681Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.681Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.681Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.695Z] 点击计数 +1, 下次间隔: 95ms
+[2026-04-15T08:13:52.800Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.800Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.800Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.800Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.810Z] 点击计数 +1, 下次间隔: 110ms
+[2026-04-15T08:13:52.800Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.924Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:52.924Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:52.924Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:52.924Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:52.924Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:52.936Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:53.033Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.033Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.033Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.033Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.033Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.043Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:53.139Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.139Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.139Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.139Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.139Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.149Z] 点击计数 +1, 下次间隔: 110ms
+[2026-04-15T08:13:53.263Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.263Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.263Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.263Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.263Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.273Z] 点击计数 +1, 下次间隔: 97ms
+[2026-04-15T08:13:53.386Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.386Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.387Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.386Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.386Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.396Z] 点击计数 +1, 下次间隔: 108ms
+[2026-04-15T08:13:53.510Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.510Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.510Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.510Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.510Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.520Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:13:53.633Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.633Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.633Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.634Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.634Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.644Z] 点击计数 +1, 下次间隔: 91ms
+[2026-04-15T08:13:53.743Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.743Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.743Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.743Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.743Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.754Z] 点击计数 +1, 下次间隔: 102ms
+[2026-04-15T08:13:53.869Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.869Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.869Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:53.869Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.869Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.879Z] 点击计数 +1, 下次间隔: 112ms
+[2026-04-15T08:13:53.993Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:53.993Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:53.993Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:53.993Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:53.993Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.003Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:13:54.101Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.102Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.102Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.102Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.102Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.112Z] 点击计数 +1, 下次间隔: 114ms
+[2026-04-15T08:13:54.240Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.240Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.240Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.240Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.240Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.251Z] 点击计数 +1, 下次间隔: 85ms
+[2026-04-15T08:13:54.349Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.349Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.349Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.349Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.349Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.360Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:54.459Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.459Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.459Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.459Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.459Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.469Z] 点击计数 +1, 下次间隔: 88ms
+[2026-04-15T08:13:54.569Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.569Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.569Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.569Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.569Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.579Z] 点击计数 +1, 下次间隔: 109ms
+[2026-04-15T08:13:54.691Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.691Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.691Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.691Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.691Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.701Z] 点击计数 +1, 下次间隔: 103ms
+[2026-04-15T08:13:54.814Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.814Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.814Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.814Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.824Z] 点击计数 +1, 下次间隔: 105ms
+[2026-04-15T08:13:54.814Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.937Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:54.937Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:54.938Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:54.938Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:54.938Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:54.948Z] 点击计数 +1, 下次间隔: 111ms
+[2026-04-15T08:13:55.061Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.061Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.061Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.061Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.062Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.072Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:55.169Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.169Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.169Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.169Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.169Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.179Z] 点击计数 +1, 下次间隔: 106ms
+[2026-04-15T08:13:55.292Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.292Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.292Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.292Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.292Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.303Z] 点击计数 +1, 下次间隔: 97ms
+[2026-04-15T08:13:55.400Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.400Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.400Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.400Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.400Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.412Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:55.523Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.523Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.523Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.523Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.523Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.533Z] 点击计数 +1, 下次间隔: 103ms
+[2026-04-15T08:13:55.649Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.649Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.650Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.650Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.650Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.661Z] 点击计数 +1, 下次间隔: 112ms
+[2026-04-15T08:13:55.773Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.773Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.773Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.773Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.773Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.783Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:55.897Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:55.897Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:55.898Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:55.897Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:55.898Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:55.907Z] 点击计数 +1, 下次间隔: 86ms
+[2026-04-15T08:13:56.005Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.005Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.005Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.005Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.005Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.015Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:56.129Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.129Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.129Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.129Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.129Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.139Z] 点击计数 +1, 下次间隔: 110ms
+[2026-04-15T08:13:56.252Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.252Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.253Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.253Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.253Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.263Z] 点击计数 +1, 下次间隔: 93ms
+[2026-04-15T08:13:56.360Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.360Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.360Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.360Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.360Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.370Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:56.485Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.485Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.485Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.485Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.496Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:13:56.485Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.609Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.610Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.609Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.610Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.609Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.620Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:56.719Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.719Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.719Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.719Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.719Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.729Z] 点击计数 +1, 下次间隔: 111ms
+[2026-04-15T08:13:56.842Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.842Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.842Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.842Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.842Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.852Z] 点击计数 +1, 下次间隔: 101ms
+[2026-04-15T08:13:56.967Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:56.967Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:56.967Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:56.967Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:56.967Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:56.977Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:57.077Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.077Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.077Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.077Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.077Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.087Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:57.204Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.204Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.204Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.204Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.204Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.214Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:57.310Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.310Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.310Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.310Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.310Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.320Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:57.415Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.416Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.415Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.416Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.416Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.426Z] 点击计数 +1, 下次间隔: 86ms
+[2026-04-15T08:13:57.525Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.525Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.525Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.525Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.525Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.537Z] 点击计数 +1, 下次间隔: 95ms
+[2026-04-15T08:13:57.633Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.633Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.633Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.633Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.633Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.645Z] 点击计数 +1, 下次间隔: 104ms
+[2026-04-15T08:13:57.756Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.756Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.756Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.756Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.756Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.768Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:13:57.879Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.879Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.879Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.879Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.879Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.888Z] 点击计数 +1, 下次间隔: 92ms
+[2026-04-15T08:13:57.987Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:57.986Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:57.987Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:57.987Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:57.987Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:57.997Z] 点击计数 +1, 下次间隔: 85ms
+[2026-04-15T08:13:58.095Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.095Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.095Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.095Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.095Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.105Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:58.202Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.202Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.202Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.202Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.202Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.217Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:58.339Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.339Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.339Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.339Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.339Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.350Z] 点击计数 +1, 下次间隔: 108ms
+[2026-04-15T08:13:58.464Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.464Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.464Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.464Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.464Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.474Z] 点击计数 +1, 下次间隔: 90ms
+[2026-04-15T08:13:58.574Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.574Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.574Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.574Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.574Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.584Z] 点击计数 +1, 下次间隔: 88ms
+[2026-04-15T08:13:58.680Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.680Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.680Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.680Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.680Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.691Z] 点击计数 +1, 下次间隔: 113ms
+[2026-04-15T08:13:58.806Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.806Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.806Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.806Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.806Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.817Z] 点击计数 +1, 下次间隔: 88ms
+[2026-04-15T08:13:58.914Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:58.914Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:58.914Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:58.914Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:58.914Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:58.924Z] 点击计数 +1, 下次间隔: 100ms
+[2026-04-15T08:13:59.025Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:59.025Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:59.025Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:59.025Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:59.025Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:59.035Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:13:59.133Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:13:59.133Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:13:59.133Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:13:59.133Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:13:59.133Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:13:59.143Z] 点击计数 +1, 下次间隔: 92ms
+[2026-04-15T08:13:59.169Z] 已清除点击定时器
+[2026-04-15T08:13:59.169Z] 全局快捷键 F8 被按下
+[2026-04-15T08:14:04.579Z] 全局快捷键 F8 被按下
+[2026-04-15T08:14:10.537Z] 全局快捷键 F8 被按下
+[2026-04-15T08:14:22.962Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:22.962Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:22.962Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:22.972Z] 点击计数 +1, 下次间隔: 92ms
+[2026-04-15T08:14:22.962Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:22.962Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:23.037Z] 已清除点击定时器
+[2026-04-15T08:14:25.782Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:25.782Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:25.782Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:25.782Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:25.792Z] 点击计数 +1, 下次间隔: 111ms
+[2026-04-15T08:14:25.782Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:25.857Z] 已清除点击定时器
+[2026-04-15T08:14:26.758Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:26.758Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:26.758Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:26.758Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:26.758Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:26.769Z] 点击计数 +1, 下次间隔: 86ms
+[2026-04-15T08:14:26.848Z] 已清除点击定时器
+[2026-04-15T08:14:27.593Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:27.593Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:27.593Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:27.593Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:27.593Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:27.602Z] 点击计数 +1, 下次间隔: 93ms
+[2026-04-15T08:14:27.664Z] 已清除点击定时器
+[2026-04-15T08:14:28.257Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:28.257Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:28.257Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:28.257Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:28.257Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:28.267Z] 点击计数 +1, 下次间隔: 98ms
+[2026-04-15T08:14:28.336Z] 已清除点击定时器
+[2026-04-15T08:14:30.970Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:30.970Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:30.970Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:30.970Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:30.980Z] 点击计数 +1, 下次间隔: 87ms
+[2026-04-15T08:14:30.970Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:31.042Z] 已清除点击定时器
+[2026-04-15T08:14:31.556Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:31.556Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:31.556Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:31.556Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:31.556Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:31.566Z] 点击计数 +1, 下次间隔: 89ms
+[2026-04-15T08:14:31.626Z] 已清除点击定时器
+[2026-04-15T08:14:32.017Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:32.017Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:32.017Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:32.017Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:32.017Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:32.027Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:14:32.092Z] 已清除点击定时器
+[2026-04-15T08:14:32.651Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:32.651Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:32.651Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:32.651Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:32.651Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:32.661Z] 点击计数 +1, 下次间隔: 107ms
+[2026-04-15T08:14:32.727Z] 已清除点击定时器
+[2026-04-15T08:14:33.085Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:33.085Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:33.085Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:33.085Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:33.094Z] 点击计数 +1, 下次间隔: 85ms
+[2026-04-15T08:14:33.085Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:33.160Z] 已清除点击定时器
+[2026-04-15T08:14:33.490Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:33.490Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:33.490Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:33.490Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:33.490Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:33.500Z] 点击计数 +1, 下次间隔: 99ms
+[2026-04-15T08:14:33.567Z] 已清除点击定时器
+[2026-04-15T08:14:34.099Z] 🔍 nircmd.exe 路径: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\tools\nircmd.exe
+[2026-04-15T08:14:34.099Z] 📁 __dirname: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app\electron
+[2026-04-15T08:14:34.099Z] 📁 app.getAppPath(): C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources\app
+[2026-04-15T08:14:34.099Z] 📁 process.resourcesPath: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6\resources
+[2026-04-15T08:14:34.111Z] 点击计数 +1, 下次间隔: 109ms
+[2026-04-15T08:14:34.099Z] 📁 当前工作目录: C:\Users\32884\AppData\Local\Temp\3CNz9JnLcMR8CQBHOtRggFcWrQ6
+[2026-04-15T08:14:34.174Z] 已清除点击定时器

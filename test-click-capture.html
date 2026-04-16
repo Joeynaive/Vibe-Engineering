@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>点击捕获测试</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #1a1a1a; color: white; }
+        .test-area { 
+            width: 500px; 
+            height: 300px; 
+            border: 2px solid #10b981; 
+            margin: 20px 0; 
+            position: relative;
+            background: #2a2a2a;
+        }
+        .log { 
+            background: #000; 
+            padding: 10px; 
+            height: 200px; 
+            overflow-y: auto; 
+            font-family: monospace; 
+            font-size: 12px;
+        }
+        button { 
+            padding: 10px 20px; 
+            margin: 5px; 
+            background: #10b981; 
+            color: white; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer;
+        }
+        button:hover { background: #059669; }
+        .recording { background: #ef4444 !important; }
+        .recording:hover { background: #dc2626 !important; }
+    </style>
+</head>
+<body>
+    <h1>点击捕获测试工具</h1>
+    <p>这个工具用于测试点击事件捕获逻辑，模拟 SuperMouse 的录制功能。</p>
+    
+    <button id="toggleBtn" onclick="toggleRecording()">开始录制</button>
+    <button onclick="clearLog()">清空日志</button>
+    
+    <div class="test-area" id="testArea">
+        <p style="text-align: center; margin-top: 130px;">在这个区域内点击进行测试</p>
+    </div>
+    
+    <div class="log" id="log"></div>
+
+    <script>
+        let isRecording = false;
+        let clickCount = 0;
+        let lastClickTime = 0;
+        
+        function log(message) {
+            const logDiv = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            logDiv.innerHTML += `[${timestamp}] ${message}\n`;
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+        
+        function toggleRecording() {
+            isRecording = !isRecording;
+            const btn = document.getElementById('toggleBtn');
+            
+            if (isRecording) {
+                btn.textContent = '停止录制';
+                btn.classList.add('recording');
+                clickCount = 0;
+                log('🎬 开始录制点击事件');
+            } else {
+                btn.textContent = '开始录制';
+                btn.classList.remove('recording');
+                log(`🛑 停止录制，总共捕获 ${clickCount} 次点击`);
+            }
+        }
+        
+        function clearLog() {
+            document.getElementById('log').innerHTML = '';
+        }
+        
+        // 模拟 SuperMouse 的点击捕获逻辑
+        function handleMouseClick(e) {
+            if (!isRecording) return;
+            
+            // 只处理左键点击
+            if (e.button !== 0) {
+                log(`⚠️ 忽略非左键点击: button=${e.button}`);
+                return;
+            }
+            
+            const clickTime = Date.now();
+            const timeDiff = clickTime - lastClickTime;
+            
+            log(`🖱️ 检测到点击: 位置(${e.clientX}, ${e.clientY}), 时间间隔=${timeDiff}ms`);
+            
+            // 防重复点击检查 (30ms 阈值)
+            if (timeDiff > 30) {
+                clickCount++;
+                lastClickTime = clickTime;
+                log(`✅ 记录点击 #${clickCount}: 位置(${e.clientX}, ${e.clientY})`);
+            } else {
+                log(`⚠️ 跳过重复点击: 时间间隔=${timeDiff}ms (阈值: 30ms)`);
+            }
+        }
+        
+        // 添加事件监听器
+        document.addEventListener('mousedown', handleMouseClick, true);
+        
+        log('📋 点击捕获测试工具已就绪');
+        log('💡 使用说明：');
+        log('   1. 点击"开始录制"按钮');
+        log('   2. 在测试区域内快速点击多次');
+        log('   3. 观察日志输出，验证是否正确捕获所有点击');
+        log('   4. 点击"停止录制"查看总计数');
+    </script>
+</body>
+</html>

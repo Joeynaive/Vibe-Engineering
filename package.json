@@ -1,0 +1,80 @@
+{
+  "main": "electron/main.cjs",
+  "name": "SuperMouse",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:vite\" \"npm run dev:electron\"",
+    "dev:vite": "vite --host",
+    "dev:electron": "wait-on http://localhost:5173 && electron .",
+    "electron:build": "vite build --outDir dist/app && electron-builder --win --publish never -c.directories.output=dist --config.npmRebuild=false --config.buildDependenciesFromSource=false",
+    "electron:build:no-sign": "vite build --outDir dist/app && ELECTRON_BUILDER_ALLOW_UNRESOLVED_DEPENDENCIES=true electron-builder --win --publish never -c.directories.output=dist",
+    "build": "vite build",
+    "start": "node server.ts",
+    "preview": "vite preview",
+    "clean": "rmdir /s /q dist 2>nul || true",
+    "lint": "tsc --noEmit",
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "build": {
+    "appId": "com.supermouse.app",
+    "asar": false,
+    "directories": {
+      "buildResources": ".",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "npmRebuild": false,
+    "buildDependenciesFromSource": false,
+    "extraMetadata": {
+      "devDependencies": {
+        "lightningcss": "1.32.0"
+      }
+    },
+    "files": [
+      "dist/app/**/*",
+      "electron/**/*",
+      "tools/nircmd.exe",
+      "tools/nircmdc.exe",
+      "package.json"
+    ]
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "@jitsi/robotjs": "^0.6.21",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "@vitest/ui": "^4.1.4",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "electron": "^41.2.0",
+    "electron-builder": "^26.8.1",
+    "electron-reload": "^2.0.0-alpha.1",
+    "fast-check": "^4.6.0",
+    "lightningcss-win32-x64-msvc": "^1.32.0",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^4.1.4",
+    "wait-on": "^9.0.5"
+  }
+}
